@@ -235,6 +235,34 @@
     ]
   },
   {
+    "name": "伍六七API (Vooqi)",
+    "slug": "vooqi",
+    "description": "A multi-model AI API gateway with OpenAI-compatible endpoints and a public integration guide.",
+    "categories": [
+      "AI & ML",
+      "Development"
+    ],
+    "type": "REST",
+    "status": "active",
+    "pricing": "paid",
+    "auth_type": "api_key",
+    "https": true,
+    "cors": "unknown",
+    "base_url": "https://vooqi.xyz/v1",
+    "added": "2026-12-25",
+    "last_verified": "2026-12-25",
+    "links": [
+      {
+        "name": "Website",
+        "url": "https://vooqi.xyz/home"
+      },
+      {
+        "name": "API Documentation",
+        "url": "https://vooqi.xyz/docs/"
+      }
+    ]
+  },
+  {
     "name": "A Bíblia Digital",
     "slug": "a-biblia-digital",
     "description": "Do not worry about managing the multiple versions of the Bible",
