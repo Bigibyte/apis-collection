@@ -1,5 +1,5 @@
 # Public APIs Collection
-![APIs: 1953](https://img.shields.io/badge/apis-1953-violet)
+![APIs: 1954](https://img.shields.io/badge/apis-1954-violet)
 ![Categories: 76](https://img.shields.io/badge/categories-76-blue)
 ![Contributions: Welcome](https://img.shields.io/badge/contributions-welcome-green)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
@@ -106,6 +106,7 @@ Want to add or fix an API? See the [contributing guide](./CONTRIBUTING.md).
 - [Redtube Api](./pages/redtube-api/README.md) - The Redtube API
 
 ### AI & ML 🤖
+- [伍六七API (Vooqi)](./pages/vooqi/README.md) - A multi-model AI API gateway with OpenAI-compatible endpoints and a public integration guide
 - [AI For Thai](./pages/ai-for-thai/README.md) - Free Various Thai AI API
 - [Amazon MI API](./pages/amazon-mi-api/README.md) - Amazon Machine Learning API simplifies the process of making predictions that require lots of expertise around model building, data cleansing and statistical analysis
 - [Amazon Transcribe](./pages/amazon-transcribe/README.md) - Automatically convert speech to text
@@ -778,6 +779,7 @@ Want to add or fix an API? See the [contributing guide](./CONTRIBUTING.md).
 
 ### Development 👨‍💻
 - [24 Pull Requests](./pages/24-pull-requests/README.md) - 24 Pull Requests is a yearly initiative to encourage contributors around the world to send 24 pull requests between December 1st and December 24th
+- [伍六七API (Vooqi)](./pages/vooqi/README.md) - A multi-model AI API gateway with OpenAI-compatible endpoints and a public integration guide
 - [Abstract](./pages/abstract/README.md) - Suite of utility API&#x27;s (validate emails, create user avatars, calculate VAT, and more)
 - [Abstract API](./pages/abstractapi/README.md) - Abstract API provides a suite of utility APIs including email validation, phone validation, IP geolocation, VAT validation, currency exchange, and holiday data via simple REST endpoints 🆓
 - [Agify.io](./pages/agify-io/README.md) - Free API to check and predict the age of a name
