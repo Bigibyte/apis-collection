@@ -1,5 +1,5 @@
 # Public APIs Collection
-![APIs: 1953](https://img.shields.io/badge/apis-1953-violet)
+![APIs: 1954](https://img.shields.io/badge/apis-1954-violet)
 ![Categories: 76](https://img.shields.io/badge/categories-76-blue)
 ![Contributions: Welcome](https://img.shields.io/badge/contributions-welcome-green)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
@@ -1226,6 +1226,7 @@ Want to add or fix an API? See the [contributing guide](./CONTRIBUTING.md).
 - [Bandsintown](./pages/bandsintown/README.md) - The Bandsintown API is designed for artists and enterprises representing artists
 - [EventBrite](./pages/eventbrite/README.md) - Eventbrite Python SDK
 - [Eventful API](./pages/eventful-api/README.md) - Eventful is a leading digital media company connecting consumers with entertainment, movies and local events
+- [Korea Public Events](./pages/korea-public-events/README.md) - Daily-updated list of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides, served with a keyless JSON API; responses also include a separate sponsored-ad object 🆓
 - [Meetup.com](./pages/meetup-com/README.md) - Find groups that host online or in person events and meet people in your local community who share your interests
 - [SeatGeek](./pages/seatgeek/README.md) - Search events, venues and performers
 - [Songkick](./pages/songkick/README.md) - Find live music near you, track your favorite artists, get instant concert alerts and buy tickets for all the best upcoming concerts
@@ -1554,6 +1555,7 @@ Want to add or fix an API? See the [contributing guide](./CONTRIBUTING.md).
 - [Ireland](./pages/ireland/README.md) - Central bank of Ireland
 - [Istanbul (İBB) Open Data](./pages/istanbul-ibb-open-data/README.md) - Data sets from the İstanbul Metropolitan Municipality (İBB)
 - [ITA&#x27;s Data Services Platform](./pages/itas-data-services-platform/README.md) - The Data Services Platform from the International Trade Administration (ITA) provides direct access to authoritative information on U 🆓
+- [Korea Public Events](./pages/korea-public-events/README.md) - Daily-updated list of Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides, served with a keyless JSON API; responses also include a separate sponsored-ad object 🆓
 - [LocalGov.jp](./pages/localgovjp/README.md) - Japan grants and subsidies (central J-Grants + 1,916 municipalities)
 - [Moldova](./pages/moldova/README.md) - Central bank of Moldova
 - [Myanmar](./pages/myanmar/README.md) - Central bank of New Myanmar
