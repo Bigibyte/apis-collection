@@ -11,4 +11,4 @@ links:
   - name: Docs / Website
     url: https://docs.abstractapi.com
   - name: API Reference
-    url: https://docs.abstractapi.com/email-validation
+    url: https://docs.abstractapi.com/api/email-reputation
