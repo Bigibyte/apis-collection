@@ -441,7 +441,7 @@
       },
       {
         "name": "API Reference",
-        "url": "https://docs.abstractapi.com/email-validation"
+        "url": "https://docs.abstractapi.com/api/email-reputation"
       }
     ]
   },
@@ -570,7 +570,7 @@
       },
       {
         "name": "API Reference",
-        "url": "https://developer.adobe.com/commerce/webapi/rest/quick-reference"
+        "url": "https://developer.adobe.com/commerce/webapi/rest/reference/"
       }
     ]
   },

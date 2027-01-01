@@ -18,7 +18,7 @@
 
 ## 🔗 Links
 - [Docs / Website](https://developer.adobe.com/commerce/webapi/rest)
-- [API Reference](https://developer.adobe.com/commerce/webapi/rest/quick-reference)
+- [API Reference](https://developer.adobe.com/commerce/webapi/rest/reference/)
 
 ## 🧰 Libraries
 *No libraries available*

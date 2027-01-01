@@ -18,7 +18,7 @@
 
 ## 🔗 Links
 - [Docs / Website](https://docs.abstractapi.com)
-- [API Reference](https://docs.abstractapi.com/email-validation)
+- [API Reference](https://docs.abstractapi.com/api/email-reputation)
 
 ## 🧰 Libraries
 *No libraries available*
