@@ -1,5 +1,5 @@
 # Public APIs Collection
-![APIs: 1953](https://img.shields.io/badge/apis-1953-violet)
+![APIs: 1954](https://img.shields.io/badge/apis-1954-violet)
 ![Categories: 76](https://img.shields.io/badge/categories-76-blue)
 ![Contributions: Welcome](https://img.shields.io/badge/contributions-welcome-green)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
@@ -1797,6 +1797,7 @@ Want to add or fix an API? See the [contributing guide](./CONTRIBUTING.md).
 - [Product Hunt](./pages/product-hunt/README.md) - The best new products, every day
 - [Reed](./pages/reed/README.md) - Official API for reed.co.uk jobs website
 - [Search.Gov Jobs](./pages/search-gov-jobs/README.md) - gov • Terms of Service • Site Policies • D
+- [The Jobs API](./pages/the-jobs-api/README.md) - Search employer job postings by title and location across countries to build job boards and alerts
 - [The Muse](./pages/the-muse/README.md) - Public API to provide job and company listings.
 - [Traitify](./pages/traitify/README.md) - A diverse set of fun visual assessments used to uncover personality types and traits
 - [Upwork](./pages/upwork/README.md) - Upwork Developers Site offers you access to Upwork&#x27;s web services
