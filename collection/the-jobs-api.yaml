@@ -1,0 +1,22 @@
+name: The Jobs API
+slug: the-jobs-api
+description: Search employer job postings by title and location across countries to build job boards and alerts.
+  Try three US listings without a key or use a plan key for international searches.
+categories:
+  - Jobs
+type: REST
+pricing: paid
+auth_type: bearer
+https: true
+base_url: https://api.thejobsapi.com
+added: 2027-01-01
+last_verified: 2027-01-01
+specification:
+  type: OpenAPI
+  version: 3.1.0
+  url: https://thejobsapi.com/openapi.json
+links:
+  - name: Documentation
+    url: https://thejobsapi.com/docs
+  - name: Free US demo (no key)
+    url: https://api.thejobsapi.com/v1/demo/jobs?limit=3
